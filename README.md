@@ -4,4 +4,4 @@
 
 Ковальчук Ігор, КН-25-1, варіант 10.
 
-Архів лежить у розділі Releases.
+Архів: [cms-kovalchuk-lab8.zip](cms-kovalchuk-lab8.zip)
